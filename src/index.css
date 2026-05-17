@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode - Soft, natural colors */
+    --color-app-bg: 249 250 251; /* gray-50 */
+    --color-app-surface: 255 255 255; /* white */
+    --color-app-border: 229 231 235; /* gray-200 */
+    --color-text-primary: 17 24 39; /* gray-900 */
+    --color-text-secondary: 107 114 128; /* gray-500 */
+    --color-text-tertiary: 156 163 175; /* gray-400 */
+    --color-msg-sent-bg: 0 136 204; /* telegram-blue */
+    --color-msg-sent-text: 255 255 255; /* white */
+    --color-msg-received-bg: 255 255 255; /* white */
+    --color-msg-received-text: 17 24 39; /* gray-900 */
+  }
+
+  .dark {
+    /* Dark Mode - Deep, muted colors for distraction-free reading */
+    --color-app-bg: 17 24 39; /* gray-900 - deep background */
+    --color-app-surface: 31 41 55; /* gray-800 - slightly lighter surface */
+    --color-app-border: 55 65 81; /* gray-700 - subtle borders */
+    --color-text-primary: 243 244 246; /* gray-100 - soft white */
+    --color-text-secondary: 156 163 175; /* gray-400 - muted secondary */
+    --color-text-tertiary: 107 114 128; /* gray-500 - subtle tertiary */
+    --color-msg-sent-bg: 37 99 235; /* blue-600 - slightly muted blue */
+    --color-msg-sent-text: 243 244 246; /* gray-100 - soft white */
+    --color-msg-received-bg: 55 65 81; /* gray-700 - muted surface */
+    --color-msg-received-text: 243 244 246; /* gray-100 - soft white */
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
